@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Table</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .price-table {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* transition: all 0.3s ease-in-out; */
+        }
+
+        .card {
+            width: 180px;
+            padding: 10px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 10px;
+            transition: all 0.3s ease-in-out;
+            margin: 10px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card1 {
+
+            background: linear-gradient(aliceblue, white);
+        }
+
+
+        .card2 {
+            background: linear-gradient(rgb(250, 202, 136), white);
+        }
+
+
+        .card3 {
+            background: linear-gradient(rgb(75, 186, 255), white);
+
+        }
+
+        .card h3,
+        p {
+            margin: 0;
+        }
+
+        button {
+            margin: 10px;
+            background-color: green;
+            color: white;
+            padding: 4px 9px;
+            font-size: 12px;
+            border: none;
+            border-radius: 5px;
+            transition: all 0.3s ease-in-out;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="price-table">
+        <div class="card card1">
+            <h3>Basic</h3>
+            <h2>$19/month</h2>
+            <p>10 GB Storage</p>
+            <p>5 Users</p>
+            <p>Email Support</p>
+            <button>CHOOSE PLAN</button>
+        </div>
+        <div class="card card2">
+            <h3>Premium</h3>
+            <h2>$49/month</h2>
+            <p>50 GB Storage</p>
+            <p>20 Users</p>
+            <p>Priority Support</p>
+            <button>CHOOSE PLAN</button>
+        </div>
+        <div class="card card3">
+            <h3>Pro</h3>
+            <h2>$99/month</h2>
+            <p>200 GB Storage</p>
+            <p>Unlimited Users</p>
+            <p>24/7 Support</p>
+            <button>CHOOSE PLAN</button>
+        </div>
+    </div>
+</body>
+
+</html>
